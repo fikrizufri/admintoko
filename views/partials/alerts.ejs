@@ -1,0 +1,6 @@
+        <% if (success) { %>
+          <div class="alert alert-success" role="status"><span class="alert-symbol">✓</span><span><%= success %></span><button type="button" class="alert-close" aria-label="Tutup">×</button></div>
+        <% } %>
+        <% if (error) { %>
+          <div class="alert alert-error" role="alert"><span class="alert-symbol">!</span><span><%= error %></span><button type="button" class="alert-close" aria-label="Tutup">×</button></div>
+        <% } %>

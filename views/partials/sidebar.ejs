@@ -1,0 +1,54 @@
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand-row">
+          <a class="brand" href="/" aria-label="StockMate dashboard">
+            <span class="brand-mark"><span></span><span></span><span></span></span>
+            <span>stock<span>mate</span></span>
+          </a>
+          <button class="sidebar-close" type="button" aria-label="Tutup menu" data-sidebar-toggle>×</button>
+        </div>
+
+        <div class="workspace-switcher">
+          <span class="workspace-icon">S</span>
+          <span class="workspace-copy"><strong>Toko Senja</strong><small>Admin workspace</small></span>
+          <span class="chevron">⌄</span>
+        </div>
+
+        <nav class="main-nav" aria-label="Menu utama">
+          <p class="nav-label">Workspace</p>
+          <a class="nav-item <%= activePage === 'dashboard' ? 'active' : '' %>" href="/">
+            <span class="nav-icon">⌂</span><span>Ringkasan</span>
+          </a>
+          <a class="nav-item <%= activePage === 'products' ? 'active' : '' %>" href="/products">
+            <span class="nav-icon">▦</span><span>Produk & Stok</span>
+          </a>
+          <a class="nav-item <%= activePage === 'purchases' ? 'active' : '' %>" href="/purchases">
+            <span class="nav-icon">↗</span><span>Pembelian</span>
+            <% if (activePage === 'purchases') { %><span class="nav-dot"></span><% } %>
+          </a>
+          <p class="nav-label secondary-label">Lainnya</p>
+          <a class="nav-item muted-nav" href="/products#low-stock">
+            <span class="nav-icon">!</span><span>Stok menipis</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="help-card">
+            <span class="help-icon">?</span>
+            <div><strong>Butuh bantuan?</strong><small>Pelajari cara kerja StockMate</small></div>
+            <span class="arrow">↗</span>
+          </div>
+          <div class="profile-row">
+            <span class="avatar">AR</span>
+            <span class="profile-copy"><strong>Admin Toko</strong><small>admin@tokosenja.id</small></span>
+            <span class="more">•••</span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="sidebar-overlay" data-sidebar-toggle></div>
+      <main class="main-content">
+        <header class="mobile-header">
+          <button class="menu-button" type="button" aria-label="Buka menu" data-sidebar-toggle>☰</button>
+          <a class="brand" href="/"><span class="brand-mark"><span></span><span></span><span></span></span><span>stock<span>mate</span></span></a>
+        </header>

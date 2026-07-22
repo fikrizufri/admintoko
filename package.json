@@ -1,0 +1,18 @@
+{
+  "name": "stockmate-admin",
+  "version": "1.0.0",
+  "description": "Admin page sederhana untuk mengelola pembelian dan stok toko",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["nodejs", "express", "ejs", "mysql"],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.1"
+  }
+}
